@@ -1,0 +1,10 @@
+name: ara6051
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cleaning & Collection Planner — neighborhood trash and recycling collection calendar (ARA 6051, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6051:
+    main: src/main.cr
